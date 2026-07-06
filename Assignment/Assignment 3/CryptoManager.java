@@ -1,22 +1,15 @@
 /* 
 
-* Class: CMSC203
-
-* Instructor: Madhvi Shah
-
+* Class: CMSC203 CRN 40539
+* Program: Assignment 3
+* Instructor: Dr. Grinberg
 * Description: This class contains static methods for performing encryption and decryption using different classical ciphers. 
-
-* Due: 10/13/2025 
-
+* Due: 7/06/2026
 * Platform/compiler: Eclipse
-
 * I pledge that I have completed the programming  assignment independently.  
-
-*  I have not copied the code from a student or any source.  
-
-*  I have not given my code to any student. 
-
-*  Print your Name here: Alex Nizeyimana 
+* I have not copied the code from a student or any source.  
+* I have not given my code to any student. 
+* Print your Name here: Alex Nizeyimana 
 
 */ 
 /**
